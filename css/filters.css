@@ -1,0 +1,67 @@
+/* =========================================
+   DIFFICULTY FILTERS
+========================================= */
+
+.difficulty-filters {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 35px 0;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 10px 20px;
+
+    border: 1px solid #333;
+    border-radius: 50px;
+
+    background: #171717;
+    color: #aaa;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background .25s ease,
+        color .25s ease,
+        border-color .25s ease,
+        transform .25s ease;
+}
+
+.filter-btn i {
+    font-size: 7px;
+}
+
+.filter-btn:hover {
+    color: #fff;
+    border-color: #ff7a00;
+    transform: translateY(-2px);
+}
+
+.filter-btn.active {
+    background: #ff7a00;
+    color: #111;
+    border-color: #ff7a00;
+}
+
+.filter-btn.active i {
+    color: #111;
+}
+
+
+/* =========================================
+   FILTERED CARDS
+========================================= */
+
+.repair-guide-card.filter-hidden {
+    display: none;
+}

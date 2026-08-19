@@ -1,0 +1,67 @@
+@import url("navbar.css");
+@import url("maintenance.css");
+@import url("Repair-guides.css");
+@import url("hardware.css");
+@import url("contact.css");
+@import url("PRELOADING.css");
+@import url("responsive.css");
+@import url("hamburger.css");
+@import url("footer.css");
+@import url("animation.css");
+
+
+
+/*========== RESET ==========*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0d0d0d;
+    color:#fff;
+}
+
+html,
+body{
+    overflow-x:hidden;
+}
+
+
+/* =========================================================
+   NAVBAR SEARCH - REMOVE INNER FOCUS BOX
+========================================================= */
+
+/* Keep the navbar search container */
+
+header .search-box {
+    position: relative;
+}
+
+
+/* Remove ALL browser/global focus styling from navbar input */
+
+header .search-box input,
+header .search-box input:focus,
+header .search-box input:active,
+header .search-box input:focus-visible {
+
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+
+    -webkit-appearance: none !important;
+    appearance: none !important;
+}
+
+
+/* Keep the navbar search itself clean */
+
+header .search-box:focus-within {
+
+    outline: none !important;
+
+}

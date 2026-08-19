@@ -1,0 +1,1616 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FIXIT - Hardware Parts</title>
+
+    <link rel="icon" href="images/favicon.png" type="image/png">
+
+    <!-- MAIN NAVBAR / GLOBAL CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- HARDWARE CSS -->
+    <link rel="stylesheet" href="css/hardware.css">
+
+    <!-- FONT AWESOME -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<header>
+
+    <a href="index.html" class="logo">
+
+        <i class="fa-solid fa-screwdriver-wrench"></i>
+
+        <span>FIXIT</span>
+
+    </a>
+
+
+    <nav id="navbar">
+
+        <!-- MOBILE SEARCH -->
+
+        <div class="mobile-search">
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    placeholder="Search guides, parts..."
+                >
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+            </div>
+
+        </div>
+
+
+        <a href="index.html">
+            <i class="fa-solid fa-house nav-icon"></i>
+            Home
+        </a>
+
+        <a href="repair-guides.html">
+            <i class="fa-solid fa-book-open nav-icon"></i>
+            Repair
+        </a>
+
+        <a href="hardware.html">
+            <i class="fa-solid fa-microchip nav-icon"></i>
+            Hardware
+        </a>
+
+        <a href="maintenance.html">
+            <i class="fa-solid fa-screwdriver-wrench nav-icon"></i>
+            Maintenance
+        </a>
+
+        <a href="contact.html">
+            <i class="fa-solid fa-envelope nav-icon"></i>
+            Contact
+        </a>
+
+        <a href="contact.html">
+            <i class="fa-solid fa-star nav-icon"></i>
+            Rate Us
+        </a>
+
+
+        <button class="mobile-signup">
+            <i class="fa-solid fa-user-plus"></i>
+            Sign Up
+        </button>
+
+    </nav>
+
+
+    <div class="menu-toggle" id="menu-toggle">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+
+
+    <!-- DESKTOP NAV RIGHT -->
+
+    <div class="nav-right">
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                placeholder="Search guides, parts..."
+            >
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+        </div>
+
+        <button>
+            Sign Up
+        </button>
+
+    </div>
+
+</header>
+
+
+<div
+    class="menu-overlay"
+    id="menu-overlay">
+</div>
+
+
+
+<!-- =====================================================
+     HARDWARE HUB
+===================================================== -->
+
+<main class="hardware-hub">
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="hardware-hero">
+
+    <div class="hardware-hero-content">
+
+        <span class="hardware-eyebrow">
+
+            <i class="fa-solid fa-microchip"></i>
+
+            FIXIT HARDWARE HUB
+
+        </span>
+
+
+        <h1>
+
+            Explore Your
+
+            <span>Hardware.</span>
+
+        </h1>
+
+
+        <p>
+
+            Discover the essential components inside a computer,
+            understand what they do, and learn how they work together.
+
+        </p>
+
+
+        <div class="hardware-hero-buttons">
+
+            <a
+                href="#components"
+                class="hardware-primary-btn"
+            >
+
+                Explore Components
+
+                <i class="fa-solid fa-arrow-down"></i>
+
+            </a>
+
+
+            <a
+                href="virtual-pc-lab.html"
+                class="hardware-secondary-btn"
+            >
+
+                Build a PC
+
+                <i class="fa-solid fa-computer"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- HERO VISUAL -->
+
+    <div class="hardware-hero-visual">
+
+        <div class="hardware-glow"></div>
+
+        <div class="hardware-orbit orbit-one"></div>
+
+        <div class="hardware-orbit orbit-two"></div>
+
+
+        <div class="hardware-chip">
+
+            <i class="fa-solid fa-microchip"></i>
+
+            <span>HARDWARE</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     COMPONENT LIBRARY
+===================================================== -->
+
+<section
+    class="hardware-components"
+    id="components"
+>
+
+
+    <div class="hardware-section-heading">
+
+        <span>
+
+            <i class="fa-solid fa-layer-group"></i>
+
+            COMPONENT LIBRARY
+
+        </span>
+
+
+        <h2>
+
+            Explore <span>Hardware Components</span>
+
+        </h2>
+
+
+        <p>
+
+            Select a component to discover its purpose,
+            function, and maintenance tips.
+
+        </p>
+
+    </div>
+
+
+
+    <!-- =================================================
+         SEARCH
+    ================================================= -->
+
+    <div class="hardware-search">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input
+            type="text"
+            id="hardwareSearch"
+            placeholder="Search hardware components..."
+        >
+
+    </div>
+
+
+    <!-- =================================================
+         COMPONENT GRID
+    ================================================= -->
+
+    <div
+        class="hardware-grid"
+        id="hardwareGrid"
+    >
+
+
+        <!-- 01 CPU -->
+
+        <article
+            class="hardware-card"
+            data-category="processing"
+            data-component="cpu"
+        >
+
+            <div class="hardware-card-image">
+
+                <img
+                    src="images/cpu.png"
+                    alt="CPU"
+                >
+
+                <span class="hardware-card-category">
+                    PROCESSING
+                </span>
+
+                <span class="hardware-card-number">
+                    01
+                </span>
+
+            </div>
+
+
+            <div class="hardware-card-content">
+
+                <div class="hardware-card-icon">
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+
+                <h3>CPU</h3>
+
+                <p>
+                    Central Processing Unit
+                </p>
+
+                <button
+                    class="hardware-explore-btn"
+                    type="button"
+                >
+                    Explore Full Details
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- 02 GPU -->
+
+        <article
+            class="hardware-card"
+            data-category="graphics"
+            data-component="gpu"
+        >
+
+            <div class="hardware-card-image">
+
+                <img
+                    src="images/gpu.jpg"
+                    alt="GPU"
+                >
+
+                <span class="hardware-card-category">
+                    GRAPHICS
+                </span>
+
+                <span class="hardware-card-number">
+                    02
+                </span>
+
+            </div>
+
+
+            <div class="hardware-card-content">
+
+                <div class="hardware-card-icon">
+                    <i class="fa-solid fa-display"></i>
+                </div>
+
+                <h3>GPU</h3>
+
+                <p>
+                    Graphics Processing Unit
+                </p>
+
+                <button
+                    class="hardware-explore-btn"
+                    type="button"
+                >
+                    Explore Full Details
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- 03 RAM -->
+
+        <article
+            class="hardware-card"
+            data-category="memory"
+            data-component="ram"
+        >
+
+            <div class="hardware-card-image">
+
+                <img
+                    src="images/ram.jpg"
+                    alt="RAM"
+                >
+
+                <span class="hardware-card-category">
+                    MEMORY
+                </span>
+
+                <span class="hardware-card-number">
+                    03
+                </span>
+
+            </div>
+
+
+            <div class="hardware-card-content">
+
+                <div class="hardware-card-icon">
+                    <i class="fa-solid fa-memory"></i>
+                </div>
+
+                <h3>RAM</h3>
+
+                <p>
+                    Random Access Memory
+                </p>
+
+                <button
+                    class="hardware-explore-btn"
+                    type="button"
+                >
+                    Explore Full Details
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- 04 MOTHERBOARD -->
+
+        <article
+            class="hardware-card"
+            data-category="foundation"
+            data-component="motherboard"
+        >
+
+            <div class="hardware-card-image">
+
+                <img
+                    src="images/motherboard.jpg"
+                    alt="Motherboard"
+                >
+
+                <span class="hardware-card-category">
+                    FOUNDATION
+                </span>
+
+                <span class="hardware-card-number">
+                    04
+                </span>
+
+            </div>
+
+
+            <div class="hardware-card-content">
+
+                <div class="hardware-card-icon">
+                    <i class="fa-solid fa-server"></i>
+                </div>
+
+                <h3>Motherboard</h3>
+
+                <p>
+                    Main Circuit Board
+                </p>
+
+                <button
+                    class="hardware-explore-btn"
+                    type="button"
+                >
+                    Explore Full Details
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- 05 SSD -->
+
+        <article
+            class="hardware-card"
+            data-category="storage"
+            data-component="ssd"
+        >
+
+            <div class="hardware-card-image">
+
+                <img
+                    src="images/ssd.jpg"
+                    alt="SSD"
+                >
+
+                <span class="hardware-card-category">
+                    STORAGE
+                </span>
+
+                <span class="hardware-card-number">
+                    05
+                </span>
+
+            </div>
+
+
+            <div class="hardware-card-content">
+
+                <div class="hardware-card-icon">
+                    <i class="fa-solid fa-hard-drive"></i>
+                </div>
+
+                <h3>SSD</h3>
+
+                <p>
+                    Solid State Drive
+                </p>
+
+                <button
+                    class="hardware-explore-btn"
+                    type="button"
+                >
+                    Explore Full Details
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- 06 HDD -->
+
+        <article
+            class="hardware-card"
+            data-category="storage"
+            data-component="hdd"
+        >
+
+            <div class="hardware-card-image">
+
+                <img
+                    src="images/hdd.jpg"
+                    alt="HDD"
+                >
+
+                <span class="hardware-card-category">
+                    STORAGE
+                </span>
+
+                <span class="hardware-card-number">
+                    06
+                </span>
+
+            </div>
+
+
+            <div class="hardware-card-content">
+
+                <div class="hardware-card-icon">
+                    <i class="fa-solid fa-hard-drive"></i>
+                </div>
+
+                <h3>HDD</h3>
+
+                <p>
+                    Hard Disk Drive
+                </p>
+
+                <button
+                    class="hardware-explore-btn"
+                    type="button"
+                >
+                    Explore Full Details
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- 07 PSU -->
+
+        <article
+            class="hardware-card"
+            data-category="power"
+            data-component="psu"
+        >
+
+            <div class="hardware-card-image">
+
+                <img
+                    src="images/power supply.jpg"
+                    alt="Power Supply Unit"
+                >
+
+                <span class="hardware-card-category">
+                    POWER
+                </span>
+
+                <span class="hardware-card-number">
+                    07
+                </span>
+
+            </div>
+
+
+            <div class="hardware-card-content">
+
+                <div class="hardware-card-icon">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+
+                <h3>PSU</h3>
+
+                <p>
+                    Power Supply Unit
+                </p>
+
+                <button
+                    class="hardware-explore-btn"
+                    type="button"
+                >
+                    Explore Full Details
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- 08 CPU COOLER -->
+
+        <article
+            class="hardware-card"
+            data-category="cooling"
+            data-component="cpucooler"
+        >
+
+            <div class="hardware-card-image">
+
+                <img
+                    src="images/cooler.jpg"
+                    alt="CPU Cooler"
+                >
+
+                <span class="hardware-card-category">
+                    COOLING
+                </span>
+
+                <span class="hardware-card-number">
+                    08
+                </span>
+
+            </div>
+
+
+            <div class="hardware-card-content">
+
+                <div class="hardware-card-icon">
+                    <i class="fa-solid fa-fan"></i>
+                </div>
+
+                <h3>CPU Cooler</h3>
+
+                <p>
+                    Processor Cooling System
+                </p>
+
+                <button
+                    class="hardware-explore-btn"
+                    type="button"
+                >
+                    Explore Full Details
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- 09 CASE FAN -->
+
+        <article
+            class="hardware-card"
+            data-category="cooling"
+            data-component="casefan"
+        >
+
+            <div class="hardware-card-image">
+
+                <img
+                    src="images/case fan.jpg"
+                    alt="Case Fan"
+                >
+
+                <span class="hardware-card-category">
+                    COOLING
+                </span>
+
+                <span class="hardware-card-number">
+                    09
+                </span>
+
+            </div>
+
+
+            <div class="hardware-card-content">
+
+                <div class="hardware-card-icon">
+                    <i class="fa-solid fa-fan"></i>
+                </div>
+
+                <h3>Case Fan</h3>
+
+                <p>
+                    Airflow and Cooling
+                </p>
+
+                <button
+                    class="hardware-explore-btn"
+                    type="button"
+                >
+                    Explore Full Details
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- 10 COMPUTER CASE -->
+
+        <article
+            class="hardware-card"
+            data-category="protection"
+            data-component="computercase"
+        >
+
+            <div class="hardware-card-image">
+
+                <img
+                    src="images/computer case.jpg"
+                    alt="Computer Case"
+                >
+
+                <span class="hardware-card-category">
+                    PROTECTION
+                </span>
+
+                <span class="hardware-card-number">
+                    10
+                </span>
+
+            </div>
+
+
+            <div class="hardware-card-content">
+
+                <div class="hardware-card-icon">
+                    <i class="fa-solid fa-computer"></i>
+                </div>
+
+                <h3>Computer Case</h3>
+
+                <p>
+                    PC Chassis
+                </p>
+
+                <button
+                    class="hardware-explore-btn"
+                    type="button"
+                >
+                    Explore Full Details
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- 11 NETWORK CARD -->
+
+        <article
+            class="hardware-card"
+            data-category="networking"
+            data-component="networkcard"
+        >
+
+            <div class="hardware-card-image">
+
+                <img
+                    src="images/nic.jpg"
+                    alt="Network Card"
+                >
+
+                <span class="hardware-card-category">
+                    NETWORKING
+                </span>
+
+                <span class="hardware-card-number">
+                    11
+                </span>
+
+            </div>
+
+
+            <div class="hardware-card-content">
+
+                <div class="hardware-card-icon">
+                    <i class="fa-solid fa-network-wired"></i>
+                </div>
+
+                <h3>Network Card</h3>
+
+                <p>
+                    Network Interface Card
+                </p>
+
+                <button
+                    class="hardware-explore-btn"
+                    type="button"
+                >
+                    Explore Full Details
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- 12 SOUND CARD -->
+
+        <article
+            class="hardware-card"
+            data-category="audio"
+            data-component="soundcard"
+        >
+
+            <div class="hardware-card-image">
+
+                <img
+                    src="images/sound card.jpg"
+                    alt="Sound Card"
+                >
+
+                <span class="hardware-card-category">
+                    AUDIO
+                </span>
+
+                <span class="hardware-card-number">
+                    12
+                </span>
+
+            </div>
+
+
+            <div class="hardware-card-content">
+
+                <div class="hardware-card-icon">
+                    <i class="fa-solid fa-volume-high"></i>
+                </div>
+
+                <h3>Sound Card</h3>
+
+                <p>
+                    Audio Processing Hardware
+                </p>
+
+                <button
+                    class="hardware-explore-btn"
+                    type="button"
+                >
+                    Explore Full Details
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- 13 WIFI ADAPTER -->
+
+        <article
+            class="hardware-card"
+            data-category="networking"
+            data-component="wifiadapter"
+        >
+
+            <div class="hardware-card-image">
+
+                <img
+                    src="images/wifi adapter.jpg"
+                    alt="Wi-Fi Adapter"
+                >
+
+                <span class="hardware-card-category">
+                    NETWORKING
+                </span>
+
+                <span class="hardware-card-number">
+                    13
+                </span>
+
+            </div>
+
+
+            <div class="hardware-card-content">
+
+                <div class="hardware-card-icon">
+                    <i class="fa-solid fa-wifi"></i>
+                </div>
+
+                <h3>Wi-Fi Adapter</h3>
+
+                <p>
+                    Wireless Network Adapter
+                </p>
+
+                <button
+                    class="hardware-explore-btn"
+                    type="button"
+                >
+                    Explore Full Details
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- 14 OPTICAL DRIVE -->
+
+        <article
+            class="hardware-card"
+            data-category="storage"
+            data-component="opticaldrive"
+        >
+
+            <div class="hardware-card-image">
+
+                <img
+                    src="images/optical drive.jpg"
+                    alt="Optical Drive"
+                >
+
+                <span class="hardware-card-category">
+                    STORAGE
+                </span>
+
+                <span class="hardware-card-number">
+                    14
+                </span>
+
+            </div>
+
+
+            <div class="hardware-card-content">
+
+                <div class="hardware-card-icon">
+                    <i class="fa-solid fa-compact-disc"></i>
+                </div>
+
+                <h3>Optical Drive</h3>
+
+                <p>
+                    CD and DVD Drive
+                </p>
+
+                <button
+                    class="hardware-explore-btn"
+                    type="button"
+                >
+                    Explore Full Details
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- 15 CMOS BATTERY -->
+
+        <article
+            class="hardware-card"
+            data-category="foundation"
+            data-component="cmosbattery"
+        >
+
+            <div class="hardware-card-image">
+
+                <img
+                    src="images/cmos battery.jpg"
+                    alt="CMOS Battery"
+                >
+
+                <span class="hardware-card-category">
+                    FOUNDATION
+                </span>
+
+                <span class="hardware-card-number">
+                    15
+                </span>
+
+            </div>
+
+
+            <div class="hardware-card-content">
+
+                <div class="hardware-card-icon">
+                    <i class="fa-solid fa-battery-half"></i>
+                </div>
+
+                <h3>CMOS Battery</h3>
+
+                <p>
+                    Motherboard Battery
+                </p>
+
+                <button
+                    class="hardware-explore-btn"
+                    type="button"
+                >
+                    Explore Full Details
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- 16 BIOS / UEFI -->
+
+        <article
+            class="hardware-card"
+            data-category="firmware"
+            data-component="biosuefi"
+        >
+
+            <div class="hardware-card-image">
+
+                <img
+                    src="images/bios chip.jpg"
+                    alt="BIOS UEFI"
+                >
+
+                <span class="hardware-card-category">
+                    FIRMWARE
+                </span>
+
+                <span class="hardware-card-number">
+                    16
+                </span>
+
+            </div>
+
+
+            <div class="hardware-card-content">
+
+                <div class="hardware-card-icon">
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+
+                <h3>BIOS / UEFI</h3>
+
+                <p>
+                    System Firmware
+                </p>
+
+                <button
+                    class="hardware-explore-btn"
+                    type="button"
+                >
+                    Explore Full Details
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- 17 EXPANSION CARD -->
+
+        <article
+            class="hardware-card"
+            data-category="expansion"
+            data-component="expansioncard"
+        >
+
+            <div class="hardware-card-image">
+
+                <img
+                    src="images/expansion cards.jpg"
+                    alt="Expansion Card"
+                >
+
+                <span class="hardware-card-category">
+                    EXPANSION
+                </span>
+
+                <span class="hardware-card-number">
+                    17
+                </span>
+
+            </div>
+
+
+            <div class="hardware-card-content">
+
+                <div class="hardware-card-icon">
+                    <i class="fa-solid fa-puzzle-piece"></i>
+                </div>
+
+                <h3>Expansion Card</h3>
+
+                <p>
+                    Hardware Expansion Device
+                </p>
+
+                <button
+                    class="hardware-explore-btn"
+                    type="button"
+                >
+                    Explore Full Details
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- 18 PCIe -->
+
+        <article
+            class="hardware-card"
+            data-category="expansion"
+            data-component="pcie"
+        >
+
+            <div class="hardware-card-image">
+
+                <img
+                    src="images/pcie.jpg"
+                    alt="PCIe"
+                >
+
+                <span class="hardware-card-category">
+                    EXPANSION
+                </span>
+
+                <span class="hardware-card-number">
+                    18
+                </span>
+
+            </div>
+
+
+            <div class="hardware-card-content">
+
+                <div class="hardware-card-icon">
+                    <i class="fa-solid fa-plug"></i>
+                </div>
+
+                <h3>PCIe</h3>
+
+                <p>
+                    Peripheral Component Interconnect Express
+                </p>
+
+                <button
+                    class="hardware-explore-btn"
+                    type="button"
+                >
+                    Explore Full Details
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- 19 SATA CABLE -->
+
+        <article
+            class="hardware-card"
+            data-category="connectivity"
+            data-component="satacable"
+        >
+
+            <div class="hardware-card-image">
+
+                <img
+                    src="images/sata cable.jpg"
+                    alt="SATA Cable"
+                >
+
+                <span class="hardware-card-category">
+                    CONNECTIVITY
+                </span>
+
+                <span class="hardware-card-number">
+                    19
+                </span>
+
+            </div>
+
+
+            <div class="hardware-card-content">
+
+                <div class="hardware-card-icon">
+                    <i class="fa-solid fa-link"></i>
+                </div>
+
+                <h3>SATA Cable</h3>
+
+                <p>
+                    Storage Data Cable
+                </p>
+
+                <button
+                    class="hardware-explore-btn"
+                    type="button"
+                >
+                    Explore Full Details
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- 20 POWER CONNECTORS -->
+
+        <article
+            class="hardware-card"
+            data-category="power"
+            data-component="powerconnectors"
+        >
+
+            <div class="hardware-card-image">
+
+                <img
+                    src="images/power connectors.jpg"
+                    alt="Power Connectors"
+                >
+
+                <span class="hardware-card-category">
+                    POWER
+                </span>
+
+                <span class="hardware-card-number">
+                    20
+                </span>
+
+            </div>
+
+
+            <div class="hardware-card-content">
+
+                <div class="hardware-card-icon">
+                    <i class="fa-solid fa-plug"></i>
+                </div>
+
+                <h3>Power Connectors</h3>
+
+                <p>
+                    PSU Component Connectors
+                </p>
+
+                <button
+                    class="hardware-explore-btn"
+                    type="button"
+                >
+                    Explore Full Details
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+
+
+    <!-- NO RESULTS -->
+
+    <div
+        class="hardware-no-results"
+        id="hardwareNoResults"
+    >
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <h3>
+            No components found
+        </h3>
+
+        <p>
+            Try searching for another hardware component.
+        </p>
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     QUIZ CTA
+===================================================== -->
+
+<section class="hardware-quiz-cta">
+
+    <div class="hardware-quiz-icon">
+
+        <i class="fa-solid fa-brain"></i>
+
+    </div>
+
+
+    <div class="hardware-quiz-content">
+
+        <span>
+            READY TO TEST YOUR KNOWLEDGE?
+        </span>
+
+        <h2>
+            Think You Know Your Hardware?
+        </h2>
+
+        <p>
+            Test what you've learned with the FixIT Hardware Quiz.
+        </p>
+
+    </div>
+
+
+    <button
+        class="hardware-quiz-btn"
+        type="button"
+    >
+
+        Start Quiz
+
+        <i class="fa-solid fa-arrow-right"></i>
+
+    </button>
+
+</section>
+
+
+</main>
+
+
+
+<!-- =====================================================
+     HARDWARE INFORMATION MODAL
+===================================================== -->
+
+<div
+    class="hardware-modal"
+    id="hardwareModal"
+>
+
+    <div
+        class="hardware-modal-overlay"
+        id="hardwareModalOverlay"
+    ></div>
+
+
+    <div class="hardware-modal-box">
+
+
+        <!-- CLOSE -->
+
+        <button
+            class="hardware-modal-close"
+            id="hardwareModalClose"
+            type="button"
+            aria-label="Close hardware information"
+        >
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+
+
+        <!-- IMAGE -->
+
+        <div class="hardware-modal-image">
+
+            <img
+                id="modalHardwareImage"
+                src=""
+                alt=""
+            >
+
+            <span id="modalHardwareCategory">
+                PROCESSING
+            </span>
+
+        </div>
+
+
+
+        <!-- CONTENT -->
+
+        <div class="hardware-modal-content">
+
+            <span
+                class="hardware-modal-number"
+                id="modalHardwareNumber"
+            >
+                COMPONENT 01
+            </span>
+
+
+            <h2 id="modalHardwareName">
+                CPU
+            </h2>
+
+
+            <p
+                class="hardware-modal-subtitle"
+                id="modalHardwareSubtitle"
+            >
+                Central Processing Unit
+            </p>
+
+
+
+            <!-- INFORMATION BOXES -->
+
+            <div class="hardware-modal-info">
+
+
+                <div class="hardware-info-box">
+
+                    <i class="fa-solid fa-circle-info"></i>
+
+                    <div>
+
+                        <span>
+                            WHAT IS IT?
+                        </span>
+
+                        <p id="modalHardwareDescription">
+                            The CPU is the main processor of a computer.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="hardware-info-box">
+
+                    <i class="fa-solid fa-gears"></i>
+
+                    <div>
+
+                        <span>
+                            MAIN FUNCTION
+                        </span>
+
+                        <p id="modalHardwareFunction">
+                            Processes instructions and performs calculations.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="hardware-info-box">
+
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                    <div>
+
+                        <span>
+                            MAINTENANCE TIP
+                        </span>
+
+                        <p id="modalHardwareTip">
+                            Keep the cooling system clean.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- FOOTER -->
+
+            <div class="hardware-modal-footer">
+
+                <span>
+
+                    <i class="fa-solid fa-lightbulb"></i>
+
+                    FixIT Learning Tip
+
+                </span>
+
+
+                <button
+                    class="hardware-modal-next"
+                    id="hardwareModalNext"
+                    type="button"
+                >
+
+                    Next Component
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     SCRIPTS
+===================================================== -->
+
+<script src="js/navbar.js"></script>
+
+<script src="js/animation.js"></script>
+
+<script src="js/hardware.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,1735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FIXIT - Maintenance</title>
+
+    <!-- EXISTING GLOBAL CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- MAINTENANCE CSS -->
+    <link rel="stylesheet" href="css/maintenance.css">
+
+    <link rel="icon" href="images/favicon.png" type="image/png">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- =====================================================
+     NAVBAR — UNCHANGED
+===================================================== -->
+
+<header>
+
+    <a href="index.html" class="logo">
+        <i class="fa-solid fa-screwdriver-wrench"></i>
+        <span>FIXIT</span>
+    </a>
+
+    <nav id="navbar">
+
+        <!-- Mobile Search -->
+        <div class="mobile-search">
+            <div class="search-box">
+                <input type="text" placeholder="Search guides, parts...">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+        </div>
+
+        <a href="index.html">
+            <i class="fa-solid fa-house nav-icon"></i>
+            Home
+        </a>
+
+        <a href="repair-guides.html">
+            <i class="fa-solid fa-book-open nav-icon"></i>
+            Repair
+        </a>
+
+        <a href="hardware.html">
+            <i class="fa-solid fa-microchip nav-icon"></i>
+            Hardware
+        </a>
+
+        <a href="maintenance.html">
+            <i class="fa-solid fa-screwdriver-wrench nav-icon"></i>
+            Maintenance
+        </a>
+
+        <a href="contact.html">
+            <i class="fa-solid fa-envelope nav-icon"></i>
+            Contact
+        </a>
+
+        <a href="contact.html">
+            <i class="fa-solid fa-star nav-icon"></i>
+            Rate Us
+        </a>
+
+        <button class="mobile-signup">
+            <i class="fa-solid fa-user-plus"></i>
+            Sign Up
+        </button>
+
+    </nav>
+
+    <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Desktop Only -->
+    <div class="nav-right">
+
+        <div class="search-box">
+            <input type="text" placeholder="Search guides, parts...">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+
+        <button>Sign Up</button>
+
+    </div>
+
+</header>
+
+<div class="menu-overlay" id="menu-overlay"></div>
+
+
+<!-- =====================================================
+     MAINTENANCE PAGE
+===================================================== -->
+
+<main class="maintenance-page">
+
+
+    <!-- =================================================
+         HERO
+    ================================================= -->
+
+    <section class="maintenance-hero">
+
+        <div class="hero-content">
+
+            <div class="maintenance-badge">
+                <i class="fa-solid fa-shield-halved"></i>
+                PREVENTIVE MAINTENANCE
+            </div>
+
+            <h1>
+                Keep Your PC
+                <span>Running Better.</span>
+            </h1>
+
+            <p>
+                Learn simple maintenance habits that can help
+                prevent hardware problems, improve performance,
+                and extend the life of your computer.
+            </p>
+
+            <div class="hero-actions">
+
+                <button
+                    class="primary-btn"
+                    id="startMaintenance">
+
+                    <i class="fa-solid fa-play"></i>
+                    Start Maintenance
+
+                </button>
+
+                <button
+                    class="secondary-btn"
+                    id="randomTipBtn">
+
+                    <i class="fa-solid fa-lightbulb"></i>
+                    Quick Tip
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PC VISUAL -->
+
+        <div class="pc-visual">
+
+            <div class="pc-glow"></div>
+
+            <div class="pc-screen">
+
+                <div class="screen-top">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="screen-content">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <strong>PC HEALTH</strong>
+
+                    <div class="health-bar">
+                        <div class="health-progress"></div>
+                    </div>
+
+                    <small>
+                        Maintenance recommended
+                    </small>
+
+                </div>
+
+            </div>
+
+            <div class="pc-stand"></div>
+
+            <div class="pc-base"></div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =================================================
+         PROGRESS TRACKER
+    ================================================= -->
+
+    <section
+        class="maintenance-dashboard"
+        id="maintenanceDashboard">
+
+        <div class="section-heading">
+
+            <div>
+
+                <span class="small-label">
+                    <i class="fa-solid fa-chart-simple"></i>
+                    MAINTENANCE TRACKER
+                </span>
+
+                <h2>
+                    Your Maintenance
+                    <span>Progress</span>
+                </h2>
+
+            </div>
+
+            <div class="progress-number">
+
+                <strong id="progressPercent">
+                    0%
+                </strong>
+
+                <span>
+                    Completed
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="progress-container">
+
+            <div class="progress-track">
+
+                <div
+                    class="progress-fill"
+                    id="progressFill">
+                </div>
+
+            </div>
+
+            <p>
+
+                <span id="completedCount">
+                    0
+                </span>
+
+                of
+
+                <span id="totalCount">
+                    20
+                </span>
+
+                maintenance tasks completed
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+  <!-- =====================================================
+     SEARCH & FILTER
+===================================================== -->
+
+<section class="maintenance-tools">
+
+    <div class="search-container">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input
+            type="text"
+            id="maintenanceSearch"
+            placeholder="Search maintenance guides..."
+            autocomplete="off"
+        >
+
+        <button
+            class="clear-search"
+            id="clearSearch"
+            type="button"
+            aria-label="Clear search">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    </div>
+
+
+    <div class="filter-wrapper">
+
+        <button
+            class="filter-toggle"
+            id="filterToggle"
+            type="button">
+
+            <i class="fa-solid fa-sliders"></i>
+
+            <span>Filter</span>
+
+            <i class="fa-solid fa-chevron-down filter-arrow"></i>
+
+        </button>
+
+
+        <div
+            class="filter-menu"
+            id="filterMenu">
+
+            <div class="filter-title">
+                <span>FILTER BY</span>
+
+                <small id="guideCount">
+                    20 guides
+                </small>
+            </div>
+
+
+            <div class="filter-options">
+
+                <button
+                    class="filter-option active"
+                    data-filter="all"
+                    type="button">
+
+                    <i class="fa-solid fa-border-all"></i>
+                    All
+
+                </button>
+
+
+                <button
+                    class="filter-option"
+                    data-filter="hardware"
+                    type="button">
+
+                    <i class="fa-solid fa-microchip"></i>
+                    Hardware
+
+                </button>
+
+
+                <button
+                    class="filter-option"
+                    data-filter="cleaning"
+                    type="button">
+
+                    <i class="fa-solid fa-broom"></i>
+                    Cleaning
+
+                </button>
+
+
+                <button
+                    class="filter-option"
+                    data-filter="software"
+                    type="button">
+
+                    <i class="fa-solid fa-laptop-code"></i>
+                    Software
+
+                </button>
+
+
+                <button
+                    class="filter-option"
+                    data-filter="safety"
+                    type="button">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+                    Safety
+
+                </button>
+
+
+                <button
+                    class="filter-option"
+                    data-filter="performance"
+                    type="button">
+
+                    <i class="fa-solid fa-gauge-high"></i>
+                    Performance
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <!-- =================================================
+         20 MAINTENANCE GUIDES
+    ================================================= -->
+
+    <section
+        class="maintenance-grid"
+        id="maintenanceGrid">
+
+
+        <!-- =================================================
+             01 CLEAN YOUR COMPUTER
+        ================================================= -->
+
+        <article
+            class="maintenance-card"
+            data-category="cleaning"
+            data-task="clean-computer">
+
+            <div class="card-top">
+
+                <div class="maintenance-icon">
+                    <i class="fa-solid fa-broom"></i>
+                </div>
+
+                <span class="task-number">
+                    01
+                </span>
+
+            </div>
+
+            <span class="difficulty easy">
+                EASY
+            </span>
+
+            <h3>
+                Clean Your Computer
+            </h3>
+
+            <p>
+                Remove dust and debris from your computer
+                to help maintain proper airflow.
+            </p>
+
+            <div class="card-tip">
+                <i class="fa-solid fa-check"></i>
+                Clean dust regularly
+            </div>
+
+            <button class="details-btn">
+                View Details
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <div class="card-details">
+
+                <ul>
+                    <li>Turn off and unplug the computer.</li>
+                    <li>Clean accessible vents and surfaces.</li>
+                    <li>Keep the workspace clean.</li>
+                </ul>
+
+            </div>
+
+            <button class="complete-btn">
+                <i class="fa-solid fa-circle-check"></i>
+                Mark Complete
+            </button>
+
+        </article>
+
+
+
+        <!-- =================================================
+             02 KEYBOARD AND MOUSE
+        ================================================= -->
+
+        <article
+            class="maintenance-card"
+            data-category="cleaning"
+            data-task="keyboard-mouse">
+
+            <div class="card-top">
+
+                <div class="maintenance-icon">
+                    <i class="fa-solid fa-keyboard"></i>
+                </div>
+
+                <span class="task-number">
+                    02
+                </span>
+
+            </div>
+
+            <span class="difficulty easy">
+                EASY
+            </span>
+
+            <h3>
+                Clean Keyboard & Mouse
+            </h3>
+
+            <p>
+                Keep your input devices clean to prevent
+                dirt and debris from affecting their use.
+            </p>
+
+            <div class="card-tip">
+                <i class="fa-solid fa-check"></i>
+                Remove dust regularly
+            </div>
+
+            <button class="details-btn">
+                View Details
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <div class="card-details">
+
+                <ul>
+                    <li>Disconnect the devices.</li>
+                    <li>Remove visible dust and debris.</li>
+                    <li>Wipe surfaces with a suitable cloth.</li>
+                </ul>
+
+            </div>
+
+            <button class="complete-btn">
+                <i class="fa-solid fa-circle-check"></i>
+                Mark Complete
+            </button>
+
+        </article>
+
+
+
+        <!-- =================================================
+             03 MONITOR
+        ================================================= -->
+
+        <article
+            class="maintenance-card"
+            data-category="cleaning"
+            data-task="monitor">
+
+            <div class="card-top">
+
+                <div class="maintenance-icon">
+                    <i class="fa-solid fa-display"></i>
+                </div>
+
+                <span class="task-number">
+                    03
+                </span>
+
+            </div>
+
+            <span class="difficulty easy">
+                EASY
+            </span>
+
+            <h3>
+                Clean Your Monitor
+            </h3>
+
+            <p>
+                Keep your display clear by regularly removing
+                dust, fingerprints, and smudges.
+            </p>
+
+            <div class="card-tip">
+                <i class="fa-solid fa-check"></i>
+                Use a soft microfiber cloth
+            </div>
+
+            <button class="details-btn">
+                View Details
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <div class="card-details">
+
+                <ul>
+                    <li>Turn the monitor off.</li>
+                    <li>Use a soft microfiber cloth.</li>
+                    <li>Avoid spraying liquid directly on the screen.</li>
+                </ul>
+
+            </div>
+
+            <button class="complete-btn">
+                <i class="fa-solid fa-circle-check"></i>
+                Mark Complete
+            </button>
+
+        </article>
+
+
+
+        <!-- =================================================
+             04 AIR VENTS
+        ================================================= -->
+
+        <article
+            class="maintenance-card"
+            data-category="cleaning"
+            data-task="air-vents">
+
+            <div class="card-top">
+
+                <div class="maintenance-icon">
+                    <i class="fa-solid fa-wind"></i>
+                </div>
+
+                <span class="task-number">
+                    04
+                </span>
+
+            </div>
+
+            <span class="difficulty easy">
+                EASY
+            </span>
+
+            <h3>
+                Clean Air Vents & Fans
+            </h3>
+
+            <p>
+                Dust buildup can restrict airflow and contribute
+                to higher component temperatures.
+            </p>
+
+            <div class="card-tip">
+                <i class="fa-solid fa-check"></i>
+                Keep ventilation areas clear
+            </div>
+
+            <button class="details-btn">
+                View Details
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <div class="card-details">
+
+                <ul>
+                    <li>Turn off and unplug the computer.</li>
+                    <li>Inspect accessible vents.</li>
+                    <li>Remove dust carefully.</li>
+                </ul>
+
+            </div>
+
+            <button class="complete-btn">
+                <i class="fa-solid fa-circle-check"></i>
+                Mark Complete
+            </button>
+
+        </article>
+
+
+
+        <!-- =================================================
+             05 COOLING FANS
+        ================================================= -->
+
+        <article
+            class="maintenance-card"
+            data-category="hardware"
+            data-task="cooling-fans">
+
+            <div class="card-top">
+
+                <div class="maintenance-icon">
+                    <i class="fa-solid fa-fan"></i>
+                </div>
+
+                <span class="task-number">
+                    05
+                </span>
+
+            </div>
+
+            <span class="difficulty medium">
+                IMPORTANT
+            </span>
+
+            <h3>
+                Check Cooling Fans
+            </h3>
+
+            <p>
+                Make sure cooling fans operate normally and
+                are not heavily obstructed by dust.
+            </p>
+
+            <div class="card-tip">
+                <i class="fa-solid fa-check"></i>
+                Watch for unusual fan noise
+            </div>
+
+            <button class="details-btn">
+                View Details
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <div class="card-details">
+
+                <ul>
+                    <li>Check accessible fans for dust.</li>
+                    <li>Listen for unusual noises.</li>
+                    <li>Seek assistance if a fan is malfunctioning.</li>
+                </ul>
+
+            </div>
+
+            <button class="complete-btn">
+                <i class="fa-solid fa-circle-check"></i>
+                Mark Complete
+            </button>
+
+        </article>
+
+
+
+        <!-- =================================================
+             06 CABLES
+        ================================================= -->
+
+        <article
+            class="maintenance-card"
+            data-category="hardware"
+            data-task="cables">
+
+            <div class="card-top">
+
+                <div class="maintenance-icon">
+                    <i class="fa-solid fa-plug"></i>
+                </div>
+
+                <span class="task-number">
+                    06
+                </span>
+
+            </div>
+
+            <span class="difficulty easy">
+                EASY
+            </span>
+
+            <h3>
+                Check Cables & Connections
+            </h3>
+
+            <p>
+                Inspect cables and connections for looseness,
+                damage, or improper placement.
+            </p>
+
+            <div class="card-tip">
+                <i class="fa-solid fa-check"></i>
+                Keep cables organized
+            </div>
+
+            <button class="details-btn">
+                View Details
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <div class="card-details">
+
+                <ul>
+                    <li>Check external cables.</li>
+                    <li>Look for visible damage.</li>
+                    <li>Make sure connections are secure.</li>
+                </ul>
+
+            </div>
+
+            <button class="complete-btn">
+                <i class="fa-solid fa-circle-check"></i>
+                Mark Complete
+            </button>
+
+        </article>
+
+
+
+        <!-- =================================================
+             07 OVERHEATING
+        ================================================= -->
+
+        <article
+            class="maintenance-card"
+            data-category="hardware"
+            data-task="overheating">
+
+            <div class="card-top">
+
+                <div class="maintenance-icon">
+                    <i class="fa-solid fa-temperature-low"></i>
+                </div>
+
+                <span class="task-number">
+                    07
+                </span>
+
+            </div>
+
+            <span class="difficulty easy">
+                EASY
+            </span>
+
+            <h3>
+                Prevent Overheating
+            </h3>
+
+            <p>
+                Proper ventilation helps computer components
+                operate within suitable temperatures.
+            </p>
+
+            <div class="card-tip">
+                <i class="fa-solid fa-check"></i>
+                Keep vents unobstructed
+            </div>
+
+            <button class="details-btn">
+                View Details
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <div class="card-details">
+
+                <ul>
+                    <li>Do not block ventilation openings.</li>
+                    <li>Keep the computer away from heat sources.</li>
+                    <li>Check that cooling fans are operating.</li>
+                </ul>
+
+            </div>
+
+            <button class="complete-btn">
+                <i class="fa-solid fa-circle-check"></i>
+                Mark Complete
+            </button>
+
+        </article>
+
+
+
+        <!-- =================================================
+             08 POWER
+        ================================================= -->
+
+        <article
+            class="maintenance-card"
+            data-category="safety"
+            data-task="power">
+
+            <div class="card-top">
+
+                <div class="maintenance-icon">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+
+                <span class="task-number">
+                    08
+                </span>
+
+            </div>
+
+            <span class="difficulty medium">
+                IMPORTANT
+            </span>
+
+            <h3>
+                Protect From Power Issues
+            </h3>
+
+            <p>
+                Good power practices can help reduce the risk
+                of damage from electrical problems.
+            </p>
+
+            <div class="card-tip">
+                <i class="fa-solid fa-check"></i>
+                Use appropriate power protection
+            </div>
+
+            <button class="details-btn">
+                View Details
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <div class="card-details">
+
+                <ul>
+                    <li>Use a suitable surge protector.</li>
+                    <li>Avoid overloaded outlets.</li>
+                    <li>Shut down the computer properly.</li>
+                </ul>
+
+            </div>
+
+            <button class="complete-btn">
+                <i class="fa-solid fa-circle-check"></i>
+                Mark Complete
+            </button>
+
+        </article>
+
+
+
+        <!-- =================================================
+             09 COMPONENT HANDLING
+        ================================================= -->
+
+        <article
+            class="maintenance-card"
+            data-category="safety"
+            data-task="components">
+
+            <div class="card-top">
+
+                <div class="maintenance-icon">
+                    <i class="fa-solid fa-hand-holding-heart"></i>
+                </div>
+
+                <span class="task-number">
+                    09
+                </span>
+
+            </div>
+
+            <span class="difficulty medium">
+                IMPORTANT
+            </span>
+
+            <h3>
+                Handle Components Carefully
+            </h3>
+
+            <p>
+                Computer components can be sensitive to physical
+                damage and electrostatic discharge.
+            </p>
+
+            <div class="card-tip">
+                <i class="fa-solid fa-check"></i>
+                Follow proper handling procedures
+            </div>
+
+            <button class="details-btn">
+                View Details
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <div class="card-details">
+
+                <ul>
+                    <li>Turn off and unplug the computer.</li>
+                    <li>Handle components by appropriate areas.</li>
+                    <li>Follow anti-static precautions.</li>
+                </ul>
+
+            </div>
+
+            <button class="complete-btn">
+                <i class="fa-solid fa-circle-check"></i>
+                Mark Complete
+            </button>
+
+        </article>
+
+
+
+        <!-- =================================================
+             10 POWER SUPPLY
+        ================================================= -->
+
+        <article
+            class="maintenance-card"
+            data-category="hardware"
+            data-task="power-supply">
+
+            <div class="card-top">
+
+                <div class="maintenance-icon">
+                    <i class="fa-solid fa-car-battery"></i>
+                </div>
+
+                <span class="task-number">
+                    10
+                </span>
+
+            </div>
+
+            <span class="difficulty medium">
+                IMPORTANT
+            </span>
+
+            <h3>
+                Check Power Supply
+            </h3>
+
+            <p>
+                Monitor signs of power supply problems and keep
+                the surrounding area properly ventilated.
+            </p>
+
+            <div class="card-tip">
+                <i class="fa-solid fa-check"></i>
+                Watch for unusual behavior
+            </div>
+
+            <button class="details-btn">
+                View Details
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <div class="card-details">
+
+                <ul>
+                    <li>Check external power connections.</li>
+                    <li>Keep ventilation areas clear.</li>
+                    <li>Seek qualified assistance for internal PSU issues.</li>
+                </ul>
+
+            </div>
+
+            <button class="complete-btn">
+                <i class="fa-solid fa-circle-check"></i>
+                Mark Complete
+            </button>
+
+        </article>
+
+
+
+        <!-- =================================================
+             11 PORTS
+        ================================================= -->
+
+        <article
+            class="maintenance-card"
+            data-category="hardware"
+            data-task="ports">
+
+            <div class="card-top">
+
+                <div class="maintenance-icon">
+                    <i class="fa-solid fa-ethernet"></i>
+                </div>
+
+                <span class="task-number">
+                    11
+                </span>
+
+            </div>
+
+            <span class="difficulty easy">
+                EASY
+            </span>
+
+            <h3>
+                Check Ports & Connectors
+            </h3>
+
+            <p>
+                Inspect ports for dust, damage, or loose
+                connections that could affect devices.
+            </p>
+
+            <div class="card-tip">
+                <i class="fa-solid fa-check"></i>
+                Keep ports clean
+            </div>
+
+            <button class="details-btn">
+                View Details
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <div class="card-details">
+
+                <ul>
+                    <li>Inspect accessible ports.</li>
+                    <li>Look for visible damage.</li>
+                    <li>Disconnect devices before cleaning.</li>
+                </ul>
+
+            </div>
+
+            <button class="complete-btn">
+                <i class="fa-solid fa-circle-check"></i>
+                Mark Complete
+            </button>
+
+        </article>
+
+
+
+        <!-- =================================================
+             12 AIRFLOW
+        ================================================= -->
+
+        <article
+            class="maintenance-card"
+            data-category="hardware"
+            data-task="airflow">
+
+            <div class="card-top">
+
+                <div class="maintenance-icon">
+                    <i class="fa-solid fa-wind"></i>
+                </div>
+
+                <span class="task-number">
+                    12
+                </span>
+
+            </div>
+
+            <span class="difficulty easy">
+                EASY
+            </span>
+
+            <h3>
+                Maintain Proper Airflow
+            </h3>
+
+            <p>
+                Good airflow helps move heat away from
+                important computer components.
+            </p>
+
+            <div class="card-tip">
+                <i class="fa-solid fa-check"></i>
+                Give your PC breathing room
+            </div>
+
+            <button class="details-btn">
+                View Details
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <div class="card-details">
+
+                <ul>
+                    <li>Keep vents unobstructed.</li>
+                    <li>Do not place the PC against walls blocking vents.</li>
+                    <li>Keep the area around the computer clear.</li>
+                </ul>
+
+            </div>
+
+            <button class="complete-btn">
+                <i class="fa-solid fa-circle-check"></i>
+                Mark Complete
+            </button>
+
+        </article>
+
+
+
+        <!-- =================================================
+             13 STORAGE
+        ================================================= -->
+
+        <article
+            class="maintenance-card"
+            data-category="data"
+            data-task="storage">
+
+            <div class="card-top">
+
+                <div class="maintenance-icon">
+                    <i class="fa-solid fa-hard-drive"></i>
+                </div>
+
+                <span class="task-number">
+                    13
+                </span>
+
+            </div>
+
+            <span class="difficulty easy">
+                EASY
+            </span>
+
+            <h3>
+                Protect Your Storage
+            </h3>
+
+            <p>
+                Proper storage care helps reduce the chance
+                of unnecessary data loss.
+            </p>
+
+            <div class="card-tip">
+                <i class="fa-solid fa-check"></i>
+                Avoid physical shocks
+            </div>
+
+            <button class="details-btn">
+                View Details
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <div class="card-details">
+
+                <ul>
+                    <li>Handle storage devices carefully.</li>
+                    <li>Avoid unnecessary physical impacts.</li>
+                    <li>Keep important files backed up.</li>
+                </ul>
+
+            </div>
+
+            <button class="complete-btn">
+                <i class="fa-solid fa-circle-check"></i>
+                Mark Complete
+            </button>
+
+        </article>
+
+
+
+        <!-- =================================================
+             14 BACKUP
+        ================================================= -->
+
+        <article
+            class="maintenance-card"
+            data-category="data"
+            data-task="backup">
+
+            <div class="card-top">
+
+                <div class="maintenance-icon">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                </div>
+
+                <span class="task-number">
+                    14
+                </span>
+
+            </div>
+
+            <span class="difficulty easy">
+                EASY
+            </span>
+
+            <h3>
+                Back Up Important Files
+            </h3>
+
+            <p>
+                Keep copies of important documents and files
+                so they can be recovered if needed.
+            </p>
+
+            <div class="card-tip">
+                <i class="fa-solid fa-check"></i>
+                Back up regularly
+            </div>
+
+            <button class="details-btn">
+                View Details
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <div class="card-details">
+
+                <ul>
+                    <li>Identify important files.</li>
+                    <li>Use a suitable backup location.</li>
+                    <li>Periodically verify your backups.</li>
+                </ul>
+
+            </div>
+
+            <button class="complete-btn">
+                <i class="fa-solid fa-circle-check"></i>
+                Mark Complete
+            </button>
+
+        </article>
+
+
+
+        <!-- =================================================
+             15 DISK SPACE
+        ================================================= -->
+
+        <article
+            class="maintenance-card"
+            data-category="data"
+            data-task="disk-space">
+
+            <div class="card-top">
+
+                <div class="maintenance-icon">
+                    <i class="fa-solid fa-folder-open"></i>
+                </div>
+
+                <span class="task-number">
+                    15
+                </span>
+
+            </div>
+
+            <span class="difficulty easy">
+                EASY
+            </span>
+
+            <h3>
+                Manage Disk Space
+            </h3>
+
+            <p>
+                Remove unnecessary files and programs to
+                keep storage organized.
+            </p>
+
+            <div class="card-tip">
+                <i class="fa-solid fa-check"></i>
+                Keep storage organized
+            </div>
+
+            <button class="details-btn">
+                View Details
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <div class="card-details">
+
+                <ul>
+                    <li>Review large unnecessary files.</li>
+                    <li>Remove files you no longer need.</li>
+                    <li>Empty the recycle bin when appropriate.</li>
+                </ul>
+
+            </div>
+
+            <button class="complete-btn">
+                <i class="fa-solid fa-circle-check"></i>
+                Mark Complete
+            </button>
+
+        </article>
+
+
+
+        <!-- =================================================
+             16 STORAGE HEALTH
+        ================================================= -->
+
+        <article
+            class="maintenance-card"
+            data-category="data"
+            data-task="storage-health">
+
+            <div class="card-top">
+
+                <div class="maintenance-icon">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+
+                <span class="task-number">
+                    16
+                </span>
+
+            </div>
+
+            <span class="difficulty medium">
+                IMPORTANT
+            </span>
+
+            <h3>
+                Check Storage Health
+            </h3>
+
+            <p>
+                Periodically monitor your storage devices for
+                signs of potential problems.
+            </p>
+
+            <div class="card-tip">
+                <i class="fa-solid fa-check"></i>
+                Monitor unusual warnings
+            </div>
+
+            <button class="details-btn">
+                View Details
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <div class="card-details">
+
+                <ul>
+                    <li>Pay attention to system warnings.</li>
+                    <li>Watch for unusual storage behavior.</li>
+                    <li>Back up important data if problems appear.</li>
+                </ul>
+
+            </div>
+
+            <button class="complete-btn">
+                <i class="fa-solid fa-circle-check"></i>
+                Mark Complete
+            </button>
+
+        </article>
+
+
+
+        <!-- =================================================
+             17 SOFTWARE
+        ================================================= -->
+
+        <article
+            class="maintenance-card"
+            data-category="software"
+            data-task="software-updates">
+
+            <div class="card-top">
+
+                <div class="maintenance-icon">
+                    <i class="fa-solid fa-arrows-rotate"></i>
+                </div>
+
+                <span class="task-number">
+                    17
+                </span>
+
+            </div>
+
+            <span class="difficulty easy">
+                EASY
+            </span>
+
+            <h3>
+                Keep Software Updated
+            </h3>
+
+            <p>
+                Software updates can provide bug fixes,
+                improvements, and security fixes.
+            </p>
+
+            <div class="card-tip">
+                <i class="fa-solid fa-check"></i>
+                Check for trusted updates
+            </div>
+
+            <button class="details-btn">
+                View Details
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <div class="card-details">
+
+                <ul>
+                    <li>Check applications for available updates.</li>
+                    <li>Use official update sources.</li>
+                    <li>Restart when an update requires it.</li>
+                </ul>
+
+            </div>
+
+            <button class="complete-btn">
+                <i class="fa-solid fa-circle-check"></i>
+                Mark Complete
+            </button>
+
+        </article>
+
+
+
+        <!-- =================================================
+             18 OPERATING SYSTEM
+        ================================================= -->
+
+        <article
+            class="maintenance-card"
+            data-category="software"
+            data-task="os-update">
+
+            <div class="card-top">
+
+                <div class="maintenance-icon">
+                    <i class="fa-brands fa-windows"></i>
+                </div>
+
+                <span class="task-number">
+                    18
+                </span>
+
+            </div>
+
+            <span class="difficulty easy">
+                EASY
+            </span>
+
+            <h3>
+                Keep Your OS Updated
+            </h3>
+
+            <p>
+                Keeping the operating system updated can improve
+                security, stability, and compatibility.
+            </p>
+
+            <div class="card-tip">
+                <i class="fa-solid fa-check"></i>
+                Install trusted system updates
+            </div>
+
+            <button class="details-btn">
+                View Details
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <div class="card-details">
+
+                <ul>
+                    <li>Check your system update settings.</li>
+                    <li>Install updates from official sources.</li>
+                    <li>Restart when required.</li>
+                </ul>
+
+            </div>
+
+            <button class="complete-btn">
+                <i class="fa-solid fa-circle-check"></i>
+                Mark Complete
+            </button>
+
+        </article>
+
+
+
+        <!-- =================================================
+             19 REMOVE PROGRAMS
+        ================================================= -->
+
+        <article
+            class="maintenance-card"
+            data-category="software"
+            data-task="remove-programs">
+
+            <div class="card-top">
+
+                <div class="maintenance-icon">
+                    <i class="fa-solid fa-trash-can"></i>
+                </div>
+
+                <span class="task-number">
+                    19
+                </span>
+
+            </div>
+
+            <span class="difficulty easy">
+                EASY
+            </span>
+
+            <h3>
+                Remove Unnecessary Programs
+            </h3>
+
+            <p>
+                Uninstall applications you no longer need
+                to keep your system organized.
+            </p>
+
+            <div class="card-tip">
+                <i class="fa-solid fa-check"></i>
+                Remove unused applications
+            </div>
+
+            <button class="details-btn">
+                View Details
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <div class="card-details">
+
+                <ul>
+                    <li>Review installed applications.</li>
+                    <li>Uninstall programs you no longer use.</li>
+                    <li>Keep important system software installed.</li>
+                </ul>
+
+            </div>
+
+            <button class="complete-btn">
+                <i class="fa-solid fa-circle-check"></i>
+                Mark Complete
+            </button>
+
+        </article>
+
+
+
+        <!-- =================================================
+             20 MALWARE
+        ================================================= -->
+
+        <article
+            class="maintenance-card"
+            data-category="software"
+            data-task="malware">
+
+            <div class="card-top">
+
+                <div class="maintenance-icon">
+                    <i class="fa-solid fa-shield-virus"></i>
+                </div>
+
+                <span class="task-number">
+                    20
+                </span>
+
+            </div>
+
+            <span class="difficulty medium">
+                IMPORTANT
+            </span>
+
+            <h3>
+                Scan for Malware
+            </h3>
+
+            <p>
+                Regular security scans can help identify
+                potentially unwanted or malicious software.
+            </p>
+
+            <div class="card-tip">
+                <i class="fa-solid fa-check"></i>
+                Use trusted security software
+            </div>
+
+            <button class="details-btn">
+                View Details
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <div class="card-details">
+
+                <ul>
+                    <li>Keep security software updated.</li>
+                    <li>Run regular security scans.</li>
+                    <li>Avoid suspicious files and downloads.</li>
+                </ul>
+
+            </div>
+
+            <button class="complete-btn">
+                <i class="fa-solid fa-circle-check"></i>
+                Mark Complete
+            </button>
+
+        </article>
+
+
+    </section>
+
+
+
+    <!-- =================================================
+         NO RESULTS
+    ================================================= -->
+
+    <div
+        class="no-results"
+        id="noResults">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <h3>
+            No maintenance task found
+        </h3>
+
+        <p>
+            Try searching for another task or category.
+        </p>
+
+    </div>
+
+  <section class="maintenance-reminder">
+
+    <div class="reminder-icon">
+        <i class="fa-solid fa-lightbulb"></i>
+    </div>
+
+    <div>
+        <span>REMEMBER</span>
+
+        <h2>
+            Prevention is better than <strong>repair.</strong>
+        </h2>
+
+        <p>
+            Regular maintenance helps keep your computer
+            reliable and working properly.
+        </p>
+    </div>
+
+</section>
+
+
+</main>
+
+
+<!-- =====================================================
+     SCRIPTS
+===================================================== -->
+
+<script src="js/navbar.js"></script>
+<script src="js/maintenance.js"></script>
+
+</body>
+</html>
